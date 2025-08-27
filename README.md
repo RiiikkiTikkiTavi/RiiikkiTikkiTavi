@@ -1,16 +1,24 @@
-## Hi there 👋
+# Привет! Я Аня 👋
 
-<!--
-**RiiikkiTikkiTavi/RiiikkiTikkiTavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Я начинающий Flutter-разработчик, увлеченный созданием красивых и удобных мобильных приложений. 
+Люблю учиться и узнавать новое. Стремлюсь писать поддерживаемый и чистый код. Открыта к изучению новых технологий и участия в новых проектах, где можно развиваться и быть частью крутой команды. Мне нравится оптимизировать работу и использовать инструменты для облегчения жизни себе и окружающим. 
 
-Here are some ideas to get you started:
+## 🛠️ Навыки:
+- Dart Core (ООП, асинхронность)
+- Flutter
+- State management (BLoC)
+- DI
+- Hive
+- Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Мои проекты:
+- [CoffeeMaker](https://github.com/RiiikkiTikkiTavi/CoffeeMaker)
+Приложение, имитирующее работу кофемашины.
+- Использованы основные принципы ООП.
+- Использована асинхронность для симуляции работы кофемашины
+- Реализован интерфейс управления напитками.
+- [Cookbook](https://github.com/RiiikkiTikkiTavi/Cookbook)
+Приложение для ведения собственной базы кулинарных рецептов.
+- Возможность добавлять, редактировать и удалять рецепты.
+- Использован стейт-менеджмент BLoC.
+- Локальное хранение данных с помощью Hive.
