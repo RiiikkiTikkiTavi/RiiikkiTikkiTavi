@@ -12,12 +12,12 @@
 - Git/GitHub
 
 ## 📱 Мои проекты:
-- [CoffeeMaker](https://github.com/RiiikkiTikkiTavi/CoffeeMaker)
+#### [CoffeeMaker](https://github.com/RiiikkiTikkiTavi/CoffeeMaker)
 Приложение, имитирующее работу кофемашины.
 - Использованы основные принципы ООП.
 - Использована асинхронность для симуляции работы кофемашины
 - Реализован интерфейс управления напитками.
-- [Cookbook](https://github.com/RiiikkiTikkiTavi/Cookbook)
+#### [Cookbook](https://github.com/RiiikkiTikkiTavi/Cookbook)
 Приложение для ведения собственной базы кулинарных рецептов.
 - Возможность добавлять, редактировать и удалять рецепты.
 - Использован стейт-менеджмент BLoC.
